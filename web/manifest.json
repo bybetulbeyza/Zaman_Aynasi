@@ -5,7 +5,7 @@
     "display": "standalone",
     "background_color": "#F8F8F1",
     "theme_color": "#14414F",
-    "description": "A new Flutter project.",
+    "description": "Bursa'nın vakıf eserlerini gösteren, dinleten ve yerinde keşfettiren mobil miras uygulaması.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
